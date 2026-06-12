@@ -1,0 +1,122 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modern Portfolio</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background: #111;
+            color: white;
+        }
+
+        header {
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+            text-align: center;
+            background: linear-gradient(135deg,#1f1f1f,#333);
+        }
+
+            header h1 {
+                font-size: 60px;
+                margin-bottom: 10px;
+            }
+
+            header p {
+                font-size: 20px;
+                color: #ccc;
+                margin-bottom: 20px;
+            }
+
+        .btn {
+            padding: 12px 25px;
+            background: #00bcd4;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+            transition: 0.3s;
+        }
+
+            .btn:hover {
+                background: #0097a7;
+            }
+
+        section {
+            padding: 80px 10%;
+        }
+
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit,minmax(250px,1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background: #222;
+            padding: 25px;
+            border-radius: 10px;
+            transition: 0.3s;
+        }
+
+            .card:hover {
+                transform: translateY(-8px);
+                background: #2d2d2d;
+            }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: #000;
+            color: #888;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Kreetan</h1>
+        <p>Frontend Developer | Designer | Programmer</p>
+        <a href="#projects" class="btn">View Projects</a>
+    </header>
+
+    <section id="projects">
+        <h2 style="margin-bottom:30px;">My Projects</h2>
+
+        <div class="cards">
+
+            <div class="card">
+                <h3>Portfolio Website</h3>
+                <p>A modern responsive portfolio using HTML and CSS.</p>
+            </div>
+
+            <div class="card">
+                <h3>Task Manager</h3>
+                <p>Simple productivity app with clean UI design.</p>
+            </div>
+
+            <div class="card">
+                <h3>Weather App</h3>
+                <p>Displays real-time weather using API integration.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2026 Kreetan. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
